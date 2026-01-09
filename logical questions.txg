@@ -1,0 +1,117 @@
+         1
+
+// first question 
+
+// void main ()
+// {
+//  for(int i=1;i<=10;i++){
+   
+//    if(i%2==0){
+//      print(" $i is even");
+     
+//    }else{
+//      print(" $i is odd");
+//    }
+//  }
+// }
+
+
+        2
+ 
+// 100 times name
+
+// void main(){
+  
+// for(int i=1;i<=100;i++){
+//     print(" Adarsh");
+    
+// }
+  
+// }
+  
+       3
+       
+
+// void main(){
+  
+//   int add (int a , int b){
+    
+//     return a+b;
+//   }
+//   print(add (3,2));
+//}
+  
+        4
+
+        
+  //void main(){
+  
+//   int add(int a, int b){
+    
+//     return(a+b);
+//  }
+//   print(add(-3,-6));
+// }
+    
+        5
+ 
+// void main(){
+  
+//   int sum(int a, int b){
+//     return(a+b);
+    
+//   }
+//   print(sum(7,3));
+// }
+ 
+        6
+
+// void main (){
+  
+//   bool LessThanOrEqualToZero (int x){
+  
+//   return x<=0;
+//   }
+//   print(LessThanOrEqualToZero(0));
+  
+// }
+  
+        7
+         
+// void main(){
+//   int num = 0;
+  
+//   if (num >0){
+//     print("number is positive");
+//   }
+//   else if(num<0){
+//     print("number is negative");
+//   }
+//   else {
+//     print("zero !!");
+//   }
+// }    
+  
+       8
+
+// void main(){
+  
+//   for (int i=1;i<=100;i++){
+//     if(i==41)
+//     continue;
+//     print(i);
+//   }
+// }
+    
+     9
+
+
+//  void main(){
+  
+//   int x(int i){
+    
+//     return(i*5);
+//  }
+//    for(int i=1;i<=10;i++){
+//   print(x(i));
+// }}
